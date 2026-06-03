@@ -97,6 +97,7 @@ open_graph:
 menu:
   home: / || fa fa-home
   about: /about/ || fa fa-user
+  tools: /tools/ || fa fa-wrench
   tags: /tags/ || fa fa-tags
   categories: /categories/ || fa fa-th
   archives: /archives/ || fa fa-archive
